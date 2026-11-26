@@ -4,6 +4,10 @@ TaskWork is an Android AI-agent client that combines multi-provider chat with ac
 
 **Current release:** `v0.69.0` (`versionCode` 259). This repository contains the buildable source, Gradle wrapper, offline models and third-party notices. Release APKs are distributed separately.
 
+## Download
+
+- [Latest release](https://github.com/yaocrow/TaskWork/releases/latest) — Android APK and SHA-256 checksums.
+
 ## Features
 
 - **Multi-provider chat** — OpenAI Chat Completions-compatible APIs, Anthropic Messages, Google Gemini and Ollama; streaming responses, multi-turn context, provider switching and conversation history.
