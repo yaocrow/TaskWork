@@ -1,0 +1,56 @@
+<!doctype html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<style>
+html,body { margin:0; padding:0; background:#fff; overflow:hidden; font-family:sans-serif; }
+#detail { position:fixed; left:24px; bottom:24px; z-index:1; padding:18px 28px; border:0; border-radius:14px; background:#222; color:#fff; font-size:28px; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<button id="detail" onclick="location.href='detail.html'">打开详情页</button>
+<script>
+const c = document.getElementById('c');
+const ctx = c.getContext('2d');
+let count = 0;
+let buttonRect = null;
+function resize() {
+  const dpr = Math.max(1, window.devicePixelRatio || 1);
+  c.width = Math.floor(innerWidth * dpr);
+  c.height = Math.floor(innerHeight * dpr);
+  c.style.width = innerWidth + 'px';
+  c.style.height = innerHeight + 'px';
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  draw();
+}
+function draw() {
+  ctx.clearRect(0, 0, innerWidth, innerHeight);
+  ctx.fillStyle = '#111';
+  ctx.font = 'bold 44px sans-serif';
+  ctx.fillText('Canvas 计数：' + count, 40, 100);
+  const x = 40, y = 180, w = innerWidth - 80, h = 120;
+  buttonRect = {x, y, w, h};
+  ctx.fillStyle = '#e91e63';
+  ctx.fillRect(x, y, w, h);
+  ctx.fillStyle = '#fff';
+  ctx.font = 'bold 40px sans-serif';
+  ctx.fillText('点击计数', x + 40, y + 76);
+  ctx.fillStyle = '#333';
+  ctx.font = '28px sans-serif';
+  ctx.fillText('计数只绘制在画布上，没有无障碍文本', 40, innerHeight - 100);
+}
+c.addEventListener('pointerdown', (event) => {
+  if (!buttonRect) return;
+  const x = event.clientX, y = event.clientY;
+  if (x >= buttonRect.x && x <= buttonRect.x + buttonRect.w &&
+      y >= buttonRect.y && y <= buttonRect.y + buttonRect.h) {
+    count += 1;
+    draw();
+  }
+});
+window.addEventListener('resize', resize);
+resize();
+</script>
+</body>
+</html>

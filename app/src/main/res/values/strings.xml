@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">TaskWork</string>
+    <string name="accessibility_service_label">TaskWork 手机操控服务</string>
+    <string name="accessibility_service_description">用于读取屏幕界面元素并执行点击、滑动、滚动、输入等操控动作，帮助完成手机任务。TaskWork 不会自动开启本服务，也不会在密码、验证码或支付界面自动输入。</string>
+    <string name="shortcut_new_chat_short">新建对话</string>
+    <string name="shortcut_new_chat_long">打开一个空白对话，直接输入新任务</string>
+    <string name="shortcut_continue_short">继续上次</string>
+    <string name="shortcut_continue_long">回到最近的对话继续提问</string>
+    <string name="shortcut_disabled">快捷方式当前不可用</string>
+    <string name="tile_new_chat">新建对话</string>
+    <string name="widget_new_chat_label">TaskWork 新建对话</string>
+    <string name="widget_new_chat_title">TaskWork</string>
+    <string name="widget_new_chat_action">新建对话</string>
+    <string name="widget_new_chat_hint">点一下开始</string>
+    <string name="widget_new_chat_description">点按打开 TaskWork 的空白对话</string>
+</resources>

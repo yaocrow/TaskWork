@@ -1,0 +1,47 @@
+# IDE / OS noise
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Gradle build outputs and caches
+.gradle/
+**/.gradle/
+.kotlin/
+**/.kotlin/
+build/
+**/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+*.hprof
+hs_err_pid*
+
+# Local machine configuration
+local.properties
+secrets.properties
+.env
+
+# Packaged artifacts and delivery files
+/dist/
+*.apk
+*.aab
+*.ap_
+*.zip
+*.log
+
+# Signing material must never be committed
+keystore.properties
+*.jks
+*.keystore
+*.p12
+*.pepk
+*.key
+
+# IDE/editor temp files
+*.bak
+*.orig
+*.rej
+*.swp
+*~

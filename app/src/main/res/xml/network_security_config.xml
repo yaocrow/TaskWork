@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- TaskWork talks to endpoints the user configures themselves. Many are local/LAN
+         OpenAI-compatible servers (Ollama, vLLM, OneAPI) that only speak plain HTTP, so
+         cleartext is permitted; the app never sends a key anywhere the user did not enter. -->
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

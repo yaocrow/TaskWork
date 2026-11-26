@@ -1,0 +1,21 @@
+# Normalise text files, but keep Windows entry points on CRLF.
+* text=auto eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Model assets and vendored AARs must be checked out byte-for-byte. Git's autocrlf would
+# rewrite the Kaldi .conf/.int/.stats files with CRLF and break the recogniser on a fresh clone.
+app/src/main/assets/models/** -text
+app/libs/*.aar -text
+*.aar -text
+*.jar -text
+*.onnx -text
+*.fst -text
+*.mdl -text
+*.ie -text
+*.dubm -text
+*.apk -text
+*.png -text
+*.jpg -text
+*.jpeg -text
+*.webp -text

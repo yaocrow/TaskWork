@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Only the temporary camera output directory is shared, and only for a single capture URI. -->
+    <cache-path
+        name="camera"
+        path="camera/" />
+    <!-- Saved Agent artifacts are app-private; this path exists only for explicit sharing. -->
+    <files-path
+        name="artifacts"
+        path="artifacts/" />
+    <!-- Per-task screenshot evidence ZIPs prepared for an explicit share. -->
+    <cache-path
+        name="evidence_export"
+        path="evidence-export/" />
+</paths>
